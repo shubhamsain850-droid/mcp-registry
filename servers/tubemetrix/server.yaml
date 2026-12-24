@@ -1,0 +1,23 @@
+name: tubemetrix
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - youtube
+    - comments
+    - live-chat
+    - remote
+about:
+  title: TubeMetrix
+  description: Download YouTube comments and live chat, plus transcripts, channel updates and stream earnings audits, via MCP, REST API and n8n. Points-based pay-as-you-go pricing from ₹49, charged only for data returned. A tool by RedFire Corporation.
+  icon: https://tubemetrix.net/icon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://tubemetrix.net/api/mcp
+oauth:
+  - provider: tubemetrix
+secret:
+    env: TUBEMETRIX_PERSONAL_ACCESS_TOKEN
